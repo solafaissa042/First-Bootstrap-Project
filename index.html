@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bootstrap1</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.2.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/css.css">
+    <style>
+        body::before{
+            content: '';
+            display: block;
+            height: 60px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navbar navbar-expand-lg bg-dark navbar-dark text-white fixed-top">
+        <div class="container">
+            <a href="#" class="navbar-brand text-success">REACT</a>
+
+            <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#minmenu"
+            >
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="minmenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a href="#hero" class="nav-link">Get started</a></li>
+                    <li class="nav-item"><a href="#features" class="nav-link">features</a></li>
+                    <li class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">learn</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#learn" class="dropdown-item">learn react</a></li>
+                            <li><a href="#next" class="dropdown-item">next</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a href="#fac" class="nav-link">Ask me</a></li>
+                </ul>
+            </div>
+        
+        </div>
+    </div>
+
+
+
+    <section id="hero" class="bg-dark text-light text-center text-sm-start py-5">
+        <div class="container">
+            <div class="d-sm-flex align-items-center justify-content-center">
+                <div>
+                   <h1 class="display-4">Learn <span class="text-success">React</span> </h1>
+                   <p class="py-1 lead">React JS is basically a JavaScript library built and maintained by Facebook. According to the creator of React JS, Jordan Walke, React is an efficient, declarative, and flexible open-source JavaScript library for building simple, fast, and scalable frontends of web applications.</p>
+                   <button class="btn btn-success">get started</button>
+                </div>
+                <img class="img-fluid w-50 py-5" src="1.svg" alt="">
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="features" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-3">features</h2>
+            <div class="row text-center">
+                <div class="col-sm-12  col-md-6 col-lg-4 mb-3">
+                    <div class="card bg-dark text-light">
+                        <div class="h1 mt-3">
+                            <i class="ri-reactjs-line"></i>
+                        </div>
+                        <div class="card-body text-center">
+                            <h4 class="card-title text-success">Flexibility</h4>
+                            <p class="card-text">Compared to other frontend frameworks, the React code is easier to maintain and is flexible due to its modular structure. This flexibility, in turn, saves a huge amount of time and cost for businesses.</p>
+                            <a href="#" class="btn btn-success">learn more</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-sm-6  col-md-6 col-lg-4 mb-3">
+                    <div class="card bg-dark text-light">
+                        <div class="h1 mt-3">
+                            <i class="ri-computer-fill"></i>
+                        </div>
+                        <div class="card-body text-center">
+                            <h4 class="card-title text-success">Performance</h4>
+                            <p class="card-text">React JS was designed to provide high performance in mind. The core of the framework offers a virtual DOM program and server-side rendering, which makes complex apps run extremely fast.</p>
+                            <a href="#" class="btn btn-success">learn more</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-6  col-md-6 col-lg-4 mb-3">
+                    <div class="card bg-dark text-light">
+                        <div class="h1 mt-3">
+                            <i class="ri-repeat-fill"></i>
+                        </div>
+                        <div class="card-body text-center">
+                            <h4 class="card-title text-success">Reusable Components</h4>
+                            <p class="card-text">It saves time for developers as they don't have to write various codes for the same features. Furthermore, if any changes are made in any particular part, it will not affect other parts of the application.</p>
+                            <a href="#" class="btn btn-success">learn more</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="learn" class="py-5">
+        <div class="container">
+            <div class="row align-items-center jstify-content-center">
+                <div class="col-md">
+                    <img src="2.svg" alt="" class="img-fluid">
+                </div>
+                <div class="col-md py-4">
+                    <h2>learn the basics</h2>
+                    <p>Starting with React should come only after you have an understanding of JavaScript. without any knowledge of JavaScript, learning React will be significantly harder, as you will struggle to figure out a lot of things.</p>
+                    <p>A good place to start is the React Documentation — it introduces the core concepts in React such as JSX, components, and so on. The official React tutorial is also great. The tutorial shows you how to build an interactive tic-tac-toe game in React.</p>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="next" class="py-5 bg-dark text-light">
+        <div class="container">
+            <div class="row align-items-center jstify-content-center flex-row-reverse">
+                <div class="col-md">
+                    <img src="3.svg" alt="" class="img-fluid">
+                </div>
+                <div class="col-md py-4">
+                    <h2 class="pb-4">where to go next</h2>
+                    <h6>Learn Other Important Concepts :</h6>
+                    <h4>React Router</h4>
+                    <p>Almost every modern JavaScript projects has some form of routing implemented to help users move between pages or states. You should learn how to work with React Router before moving on to Redux.</p>
+                    <h4>Redux</h4>
+                    <p>As your React application grows, the need will arise to do more complex things like manage states across components. This is where Redux and the Flux Architecture comes in.</p>
+                    <h6 class="pt-4">Going Further :</h6>
+                    <p>Next.js — A server rendering framework built by the guys at Zeit. Server-side rendering involves pre-rendering content on the server, before sending a response to the browser</p>
+                    <p>React Native — Framework for creating native mobile applications using React.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+
+    <section id="fac" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-3">frecuently asked questions</h2>
+            <div class="accordion accordion-flush" id="bt-fac">
+                <div class="accordion-item ">
+                    <h5 class="accordion-header" id="question-1">
+                        <button class="accordion-button bg-success text-dark" type="button" data-bs-toggle="collapse" data-bs-target="#answer-1"><h5>What is the most important thing in React?</h5></button>
+                    </h5>
+                    <div class="accordion-collapse collapse px-4 py-3" id="answer-1" data-bs-parent="#bt-fac" >
+                        Components: Understanding components is fundamental in React. Components are the building blocks of React applications, encapsulating UI elements and their behavior. Learning about functional components and class components, as well as when to use each, is crucial.
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h5 class="accordion-header" id="question-2">
+                        <button class="accordion-button bg-success text-dark" type="button" data-bs-toggle="collapse" data-bs-target="#answer-2"><h5>What is React best used for?</h5></button>
+                    </h5>
+                    <div class="accordion-collapse collapse px-4 py-3" id="answer-2" data-bs-parent="#bt-fac">
+                        React. js, a frontend-focused JS library used mainly for building single-page and multi-page interfaces, is one of the most popular programming technologies worldwide, and the number of companies reaching out to it proves its solid position.
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h5 class="accordion-header" id="question-3">
+                        <button class="accordion-button bg-success text-dark" type="button" data-bs-toggle="collapse" data-bs-target="#answer-3"><h5>What problem does React solve?</h5></button>
+                    </h5>
+                    <div class="accordion-collapse collapse px-4 py-3" id="answer-3" data-bs-parent="#bt-fac">
+                        Traditionally, web development involved manipulating the DOM directly with JavaScript. This approach can be cumbersome, error-prone, and difficult to scale. React solves these problems by providing a more efficient and organized way to build UIs.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <footer class="py-4 bg-dark text-light text-center position-relative">
+        <div class="container">
+            <p class="lead">
+                copyright &copy; 29-3-2024 &#129293;
+            </p>
+            <a href="#" class="position-absolute bottom-0 end-0 p-2  text-success">
+                <i class="ri-arrow-up-circle-line h3"></i>
+            </a>
+            
+        </div>
+    </footer>
+
+
+
+    <script src="js/js.js"></script>
+</body>
+</html>
